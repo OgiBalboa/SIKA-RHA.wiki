@@ -6,7 +6,8 @@ SIKAR- HA Bir robotun yazılımı ve donanımını içeren kompleks yapılı pro
 * SIKAR-HA projesinin %25'inden altında yararlanarak yaptığınız açık kaynak projelerinizde, SIKAR-HA'yı credits bölümüne ekleyerek kendi lisansınıza sahip olabilirsiniz.
 
 * SIKAR-HA projesinin %25'inden fazla yararlanarak yaptığınız açık kaynak projelerinizde, proje adı , logosu veya SIKAR-HA'yı anımsatacak herhangi bir işareti projenizde bulundurmanız gerekmektedir.
-SIKAR-HA projesi ticari alanda kullanılamaz. Ticari alanda kullanmak için gerekli koşullar :
+
+* SIKAR-HA projesi ticari alanda kullanılamaz. Ticari alanda kullanmak için gerekli koşullar :
 1. Ticari gelirin, projenin kullanım yüzdesi kadarı açık-kaynak projeleri geliştirmekte olan kişilere destek olarak verilmeli
 2. İlk madde gerçekleştirilmez ise kullanıcının geliştirdiği ticari projenin SIKAR-HA kullanılarak yapılan bölümlerinin tümü açık kaynak olarak paylaşılmalıdır.
 
