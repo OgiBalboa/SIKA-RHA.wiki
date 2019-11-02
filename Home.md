@@ -1,6 +1,8 @@
 # SIKAR-HA Wiki'ye hoşgeldiniz !
 ![](https://github.com/OgiBalboa/SIKAR-HA/blob/main/ScreenShots/mainmenu.png?raw=true)
 
+http://abyz.me.uk/rpi/pigpio/code/gpiotest.zip
+
 SIKAR- HA Bir robotun yazılımı ve donanımını içeren kompleks yapılı projenin adıdır. SIKAR-HA 'nın amacı robotların yazılımsal ve donanımsal yapılarını özgün olarak tasarlamak ve geliştirmektir. Eğer kendinize ait bir robot projesi geliştirmek istiyorsanız bunu SIKAR-Ha'nın veri havuzundan yararlanarak yapabilirsiniz. 
 
 * SIKAR-HA projesinin %25'inden altında yararlanarak yaptığınız açık kaynak projelerinizde, SIKAR-HA'yı credits bölümüne ekleyerek kendi lisansınıza sahip olabilirsiniz.
